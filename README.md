@@ -54,7 +54,7 @@ kaggle-pandas-exercises/
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/kaggle-pandas-exercises.git
+git clone https://github.com/<XalidHuseynov>/kaggle-pandas-exercises.git
 cd kaggle-pandas-exercises
 
 python -m venv .venv
